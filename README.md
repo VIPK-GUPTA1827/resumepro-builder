@@ -9,6 +9,9 @@ A real-time resume builder with an **ATS validation engine** that scores resume 
 
 🚀 **Live Demo**: [resumepro-builder.vercel.app](https://resumepro-builder.vercel.app/)
 
+
+![ResumePro Builder interface](https://raw.githubusercontent.com/VIPK-GUPTA1827/portfolio/main/images/resumepro.webp)
+
 ---
 
 ## ✨ Features
